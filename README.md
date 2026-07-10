@@ -56,21 +56,29 @@
 * **Communication:** RS485, TCP/UDP
 
 ---
-
 ## 📂 파일 구조 (File Structure)
-```text
-📦 TNT_Autonomous_humidity_regulator
- ┣ 📜 README.md                    # 프로젝트 개요 (현재 파일)
- ┣ 📜 cartographer.lua             # Cartographer SLAM 파라미터 튜닝 파일
- ┣ 📜 nav2.yaml                    # Navigation2 (Nav2) 파라미터 튜닝 파일
- ┣ 📜 ros2_fix.py                  # 메인 ROS2 주행 제어 및 통합 노드
- ┣ 📜 commu_test.py                # 하드웨어 통신 테스트 스크립트
- ┣ 📜 ktheta.py                    # 로봇 방향(Theta) 및 기구학 측정/테스트 스크립트
- ┣ 📜 measure_linear.py            # 선속도 및 오도메트리 측정/테스트 스크립트
- ┣ 📜 tnt2.urdf.xacro              # 로봇 URDF 모델링 파일
- ┣ 📜 mapfinal.pgm                 # 완성된 2D 환경 맵 이미지(원본)
- ┣ 📜 mapfinal.yaml                # 2D 환경 맵 메타데이터
- ┣ 📜 mapfinal.png                 # 완성된 2D 환경 맵 이미지(캡처)
- ┗ 📜 실행순서(IMU없이).odt        # IMU 없이 로봇을 구동하기 위한 가이드 문서
 
- 
+| 파일 / 폴더명 | 설명 |
+| :--- | :--- |
+| 📜 **README.md** | 프로젝트 개요 (현재 파일) |
+| 📜 **cartographer.lua** | Cartographer SLAM 파라미터 튜닝 파일 |
+| 📜 **nav2.yaml** | Navigation2 (Nav2) 파라미터 튜닝 파일 |
+| 📜 **ros2_fix.py** | 메인 ROS2 주행 제어 및 통합 노드 |
+| 📜 **commu_test.py** | 하드웨어 통신 테스트 스크립트 |
+| 📜 **ktheta.py** | 로봇 방향(Theta) 및 기구학 측정/테스트 스크립트 |
+| 📜 **measure_linear.py** | 선속도 및 오도메트리 측정/테스트 스크립트 |
+| 📜 **tnt2.urdf.xacro** | 로봇 URDF 모델링 파일 |
+| 📜 **mapfinal.pgm** | 완성된 2D 환경 맵 이미지(원본) |
+| 📜 **mapfinal.yaml** | 2D 환경 맵 메타데이터 |
+| 📜 **mapfinal.png** | 완성된 2D 환경 맵 이미지(캡처) |
+| 📜 **실행순서(IMU없이).odt** | IMU 없이 로봇을 구동하기 위한 가이드 문서 |
+
+---
+
+## 🏗️ 시스템 아키텍처
+
+### 1. 제어 알고리즘 블록도
+![제어알고리즘](./images/제어흐름도.png)
+
+### 2. 마이크로프로세서 회로도
+![쇼츠공모전 상장](./images/마이크로프로세서%20회로도.png)   ![쇼츠공모전 상장](./images/아두이노%20회로도.png)
