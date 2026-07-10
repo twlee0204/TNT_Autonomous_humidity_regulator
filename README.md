@@ -29,6 +29,8 @@
 자율주행 기술을 활용하여 공간 내의 습도를 스스로 조절하는 스마트 로봇입니다. 
 지정된 맵(Map) 내부를 스스로 탐색(SLAM)하고, 목표 지점까지 장애물을 회피하며 이동(Navigation2)하여 쾌적한 실내 환경을 유지합니다. Linux 환경에서 ROS2를 기반으로 구동되며, 카토그래퍼(Cartographer)를 이용한 정밀한 맵핑과 자율주행 알고리즘이 적용되어 있습니다.
 
+> 💡 **아래 썸네일을 클릭하면 유튜브 영상 링크로 이동합니다.**
+
 ### 1. 전체 기능 소개 및 시연 영상(Youtube 링크)
 [![전체 기능 소개](https://img.youtube.com/vi/my3fY1go_iw/0.jpg)](https://www.youtube.com/watch?v=my3fY1go_iw)
 
